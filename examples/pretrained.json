@@ -1,0 +1,16 @@
+{
+  "models": [
+    {
+      "name": "Pretrained - raw",
+      "layers": "../data/pretrained/train",
+      "kind": "pretrained",
+      "scaling": "none"
+    },
+    {
+      "name": "Pretrained - standardized",
+      "layers": "../data/pretrained/train",
+      "kind": "pretrained",
+      "scaling": "standard"
+    }
+  ]
+}

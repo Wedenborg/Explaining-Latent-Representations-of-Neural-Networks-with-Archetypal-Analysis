@@ -1,0 +1,149 @@
+{
+  "source_repository": "LatentSpace_AA_Representations",
+  "artifacts": [
+    {
+      "source": "figures/cub_100_projected_vs_latent_accuracy.png",
+      "source_sha256": "3f2c1df86a710339dc6765ac83323eaf2c2a6d592a28f2b6b5ecf2fb721cac5d",
+      "destination": "figures/reference/figures/cub_100_projected_vs_latent_accuracy.pdf",
+      "conversion": "Raster PNG embedded in PDF at 300 dpi; no new experiment"
+    },
+    {
+      "source": "figures/cub_20_projected_vs_latent_accuracy.png",
+      "source_sha256": "21b66801faa5c3e47b4f9ca647620d93b1d5fe1b4ac7c3cb6e3f558064696736",
+      "destination": "figures/reference/figures/cub_20_projected_vs_latent_accuracy.pdf",
+      "conversion": "Raster PNG embedded in PDF at 300 dpi; no new experiment"
+    },
+    {
+      "source": "figures/cub_archetype_curves.png",
+      "source_sha256": "282e6a1c533b283a05211f25f2509295c29e04775b03a613725b8021b5702f62",
+      "destination": "figures/reference/figures/cub_archetype_curves.pdf",
+      "conversion": "Raster PNG embedded in PDF at 300 dpi; no new experiment"
+    },
+    {
+      "source": "figures/organcmnist_10_projected_range_vs_latent_accuracy.png",
+      "source_sha256": "e6df22b26a5f65715f28f56ffb330715e1946088fa17fc9a9c37640c700d903d",
+      "destination": "figures/reference/figures/organcmnist_10_projected_range_vs_latent_accuracy.pdf",
+      "conversion": "Raster PNG embedded in PDF at 300 dpi; no new experiment"
+    },
+    {
+      "source": "figures/organcmnist_10_projected_vs_latent_accuracy.png",
+      "source_sha256": "cc331ac326f8592ad23b4dff24c64bc745d2d22ffd40c4425a2446b1632428e7",
+      "destination": "figures/reference/figures/organcmnist_10_projected_vs_latent_accuracy.pdf",
+      "conversion": "Raster PNG embedded in PDF at 300 dpi; no new experiment"
+    },
+    {
+      "source": "figures/organcmnist_20_projected_vs_latent_accuracy.png",
+      "source_sha256": "d14cbd8fe449329a32834a7f2fe87fe47c60ef629de7f436d736b0c70e89a567",
+      "destination": "figures/reference/figures/organcmnist_20_projected_vs_latent_accuracy.pdf",
+      "conversion": "Raster PNG embedded in PDF at 300 dpi; no new experiment"
+    },
+    {
+      "source": "figures/organcmnist_5_projected_vs_latent_accuracy.png",
+      "source_sha256": "682381e9989cc0ca8c815365c25ddfb410115ade840bc11a54adca76f1458d1c",
+      "destination": "figures/reference/figures/organcmnist_5_projected_vs_latent_accuracy.pdf",
+      "conversion": "Raster PNG embedded in PDF at 300 dpi; no new experiment"
+    },
+    {
+      "source": "figures/organcmnist_archetype_curves.png",
+      "source_sha256": "6b0364a4b467bda2c61dd71e8fd22a75207c24ce9c101d5020af931189af9a5d",
+      "destination": "figures/reference/figures/organcmnist_archetype_curves.pdf",
+      "conversion": "Raster PNG embedded in PDF at 300 dpi; no new experiment"
+    },
+    {
+      "source": "plots/archetypes/cub_dino_norm_layer12_5arcs.png",
+      "source_sha256": "c8d47409833806d7da13819232b601bdf3bbe16f61a68e787a76922c02b38d0c",
+      "destination": "figures/reference/plots/archetypes/cub_dino_norm_layer12_5arcs.pdf",
+      "conversion": "Raster PNG embedded in PDF at 300 dpi; no new experiment"
+    },
+    {
+      "source": "plots/archetypes/cub_dino_norm_layer1_5arcs.png",
+      "source_sha256": "bdc21354275ff3ff69594b11d138d5be049ec2b14559f245d2349c1ad3ce6312",
+      "destination": "figures/reference/plots/archetypes/cub_dino_norm_layer1_5arcs.pdf",
+      "conversion": "Raster PNG embedded in PDF at 300 dpi; no new experiment"
+    },
+    {
+      "source": "plots/archetypes/cub_resnet_norm_layer1_5arcs.png",
+      "source_sha256": "d9c57a1f5d2e26a066d355437b9290d4e7d1d2fe2138104e4acd83eefd015eb8",
+      "destination": "figures/reference/plots/archetypes/cub_resnet_norm_layer1_5arcs.pdf",
+      "conversion": "Raster PNG embedded in PDF at 300 dpi; no new experiment"
+    },
+    {
+      "source": "plots/archetypes/cub_vit_norm_layer12_5arcs.png",
+      "source_sha256": "108965b0cdbb58544f691a6ad93196c042c58a375efb3ca3f4de67abac2ed4b7",
+      "destination": "figures/reference/plots/archetypes/cub_vit_norm_layer12_5arcs.pdf",
+      "conversion": "Raster PNG embedded in PDF at 300 dpi; no new experiment"
+    },
+    {
+      "source": "plots/archetypes/cub_vit_norm_layer1_5arcs.png",
+      "source_sha256": "541587fa45e4bf84f7dcc7891b45d17448c4353ad871c0d5984657e1b1e508d9",
+      "destination": "figures/reference/plots/archetypes/cub_vit_norm_layer1_5arcs.pdf",
+      "conversion": "Raster PNG embedded in PDF at 300 dpi; no new experiment"
+    },
+    {
+      "source": "plots/archetypes/organcmnist_dino_norm_layer12_5arcs.png",
+      "source_sha256": "f6466cda187845821cd41b9860a696dd145936c19b396f00c3db5d099928a6de",
+      "destination": "figures/reference/plots/archetypes/organcmnist_dino_norm_layer12_5arcs.pdf",
+      "conversion": "Raster PNG embedded in PDF at 300 dpi; no new experiment"
+    },
+    {
+      "source": "plots/archetypes/organcmnist_dino_norm_layer1_5arcs.png",
+      "source_sha256": "784f019e8ffdea23870f29aa951bb471d77190a2e767c401e23393118b39a3d9",
+      "destination": "figures/reference/plots/archetypes/organcmnist_dino_norm_layer1_5arcs.pdf",
+      "conversion": "Raster PNG embedded in PDF at 300 dpi; no new experiment"
+    },
+    {
+      "source": "plots/archetypes/organcmnist_resnet_norm_layer1_5arcs.png",
+      "source_sha256": "6dd20e2722821b86d114f4dd8ac997e1dd4fdcc89b2e2295e8fe3f9626ba627a",
+      "destination": "figures/reference/plots/archetypes/organcmnist_resnet_norm_layer1_5arcs.pdf",
+      "conversion": "Raster PNG embedded in PDF at 300 dpi; no new experiment"
+    },
+    {
+      "source": "plots/archetypes/organcmnist_vit_norm_layer12_5arcs.png",
+      "source_sha256": "45a77851c886a58ef0e631d62e3c07622326cb03443a993f69c73eb2ebc53474",
+      "destination": "figures/reference/plots/archetypes/organcmnist_vit_norm_layer12_5arcs.pdf",
+      "conversion": "Raster PNG embedded in PDF at 300 dpi; no new experiment"
+    },
+    {
+      "source": "plots/archetypes/organcmnist_vit_norm_layer1_5arcs.png",
+      "source_sha256": "93132493abf0270cccc26c71f54647a9b165c55d122d51ba03a6488d8ac1eb04",
+      "destination": "figures/reference/plots/archetypes/organcmnist_vit_norm_layer1_5arcs.pdf",
+      "conversion": "Raster PNG embedded in PDF at 300 dpi; no new experiment"
+    },
+    {
+      "source": "plots/cub_archetype_consistency.png",
+      "source_sha256": "dca8e2c0aaeb9d7ab1af87b4d6d0a0594cee20af7ed9a03350d80ba2ec61dc53",
+      "destination": "figures/reference/plots/cub_archetype_consistency.pdf",
+      "conversion": "Raster PNG embedded in PDF at 300 dpi; no new experiment"
+    },
+    {
+      "source": "plots/cub_vit_norm_layer12_5arcs.png",
+      "source_sha256": "ee51ffe169c6fda3b10b1f5ed4be540003e991873ca442cbacbade74b8fdacf3",
+      "destination": "figures/reference/plots/cub_vit_norm_layer12_5arcs.pdf",
+      "conversion": "Raster PNG embedded in PDF at 300 dpi; no new experiment"
+    },
+    {
+      "source": "plots/cub_vit_norm_layer1_5arcs.png",
+      "source_sha256": "bdbd67b731661530e7e81c861c04ecd47f329b5e8080a72467a3ba9089752074",
+      "destination": "figures/reference/plots/cub_vit_norm_layer1_5arcs.pdf",
+      "conversion": "Raster PNG embedded in PDF at 300 dpi; no new experiment"
+    },
+    {
+      "source": "plots/organcmnist_archetype_consistency.png",
+      "source_sha256": "cc468264c92cfd2bd1db29f76bf43ef8c05b32f9663965740720b3eea65368e3",
+      "destination": "figures/reference/plots/organcmnist_archetype_consistency.pdf",
+      "conversion": "Raster PNG embedded in PDF at 300 dpi; no new experiment"
+    },
+    {
+      "source": "nmi_results_cub_split0.csv",
+      "source_sha256": "1c27d0220e1d9ceb9dd0842189cf24a4f8185ddd735418552d36f9034cdf7b05",
+      "destination": "results/reference/nmi_results_cub_split0.csv",
+      "conversion": "Unmodified CSV"
+    },
+    {
+      "source": "nmi_results_organcmnist_split0.csv",
+      "source_sha256": "dd0d34faa16ee2618d11eb3c8610d4d139385cd400cc0ed4430424f90bff55e5",
+      "destination": "results/reference/nmi_results_organcmnist_split0.csv",
+      "conversion": "Unmodified CSV"
+    }
+  ]
+}

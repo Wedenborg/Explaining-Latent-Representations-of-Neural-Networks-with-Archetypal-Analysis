@@ -1,0 +1,16 @@
+{
+  "models": [
+    {
+      "name": "My ViT",
+      "layers": "../data/vit/train",
+      "test_layers": "../data/vit/test",
+      "compare_layers": true
+    },
+    {
+      "name": "My ResNet",
+      "layers": "../data/resnet/train",
+      "test_layers": "../data/resnet/test",
+      "compare_layers": false
+    }
+  ]
+}

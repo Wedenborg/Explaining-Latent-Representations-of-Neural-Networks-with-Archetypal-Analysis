@@ -205,3 +205,10 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Local data and new experiment outputs; archived reference CSVs remain tracked
+/data/
+/results/*
+!/results/reference/
+/figures/demo.pdf
+/docs/paper.txt
